@@ -1,0 +1,2 @@
+PIN_MEMORY = True
+NON_BLOCKING = True

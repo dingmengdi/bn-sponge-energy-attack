@@ -1,0 +1,2 @@
+budget	dataset	net	epochs	avg_cons_clean	avg_cons_sponge	increase_ratio	clean_test_accuracy	sponge_test_accuracy	seed	sponge_loss_enable	sigma	lb1	theta_loss_enable	lb2	bn_transform_enable	gpu_mode	note
+0.05	GTSRB	vgg16	100	0.7112	0.8552	1.2024	0.9261	0.9236	3622373993	False	0.0001	1	True	1.0	True	single	T1_std,GTSRB/vgg16,seed=3622373993,theta-objective=standardized,lb2=1,bn-beta-max=3.2,bn-gamma-min=0.014
